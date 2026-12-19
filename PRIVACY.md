@@ -10,7 +10,7 @@ When you link Plex, the app contacts Plex over HTTPS to request a sign-in code, 
 
 The active Plex token is stored in this device’s Keychain. The app also remembers a local profile ID and your last server and library IDs to restore your selection. Switching profiles replaces the active sign-in. Use Sign out in the server menu to remove it. You can also revoke device access through Plex.
 
-Your selected server receives authenticated requests for searches, library details, artwork and streams. Playback requests can include media and session IDs, quality, track choices and conversion settings. Server operators may log requests and see viewing activity. Plex and your server operator manage their own records.
+Your selected server receives authenticated requests for searches, library details, related movie suggestions, artwork and streams. Playback requests can include media and session IDs, quality, track choices and conversion settings. Server operators may log requests and see viewing activity. Plex and your server operator manage their own records.
 
 ## Plex watch progress
 
@@ -40,17 +40,19 @@ Recover interrupted movies is on by default. One local snapshot holds a media ID
 
 ## Viewing preferences
 
-Playback, volume, language, room and accessibility preferences stay in the app’s local settings until changed or cleared. Delete named room setups in Favorites. Remember movie settings is on by default and associates video format, eye order and screen settings with up to 100 file fingerprints or hashed Plex profile and media IDs. Disable this feature or clear its saved settings in Movie options → Playback. Clearing history alone keeps these preferences.
+Playback, volume, language, room and accessibility preferences stay in the app’s local settings until changed or cleared. Rename or delete named room setups in Favorites or Presets. Remember movie settings is on by default and associates video format, eye order and screen settings with up to 100 file fingerprints or hashed Plex profile and media IDs. Disable this feature or clear its saved settings in Movie options → Playback. Clearing history alone keeps these preferences.
 
 ## Watching together with SharePlay
 
 Apple provides SharePlay and spatial seating. Participants receive a demo selection, Plex server and media IDs or a file fingerprint, plus playback timing, readiness, nominations and votes. Each person opens their own stream. Group messages exclude sign-ins, stream URLs, file paths and the video itself. The app uses session participant IDs and seating status to coordinate the group. The shared watchlist lasts for the session.
 
+During shared playback, the headsets exchange playback positions and player states about every five seconds to estimate synchronization and show buffering. For Plex titles, the viewer coordinating the start also receives each participant’s choice about automatically skipping intros. A shared automatic skip requires everyone to opt in. Local intro skipping and sharing that preference are separate settings, both off by default.
+
 If you send a reaction or VR pointer, others receive the emoji or selected video coordinates, projection and timing. The pointer does not send gaze or head position. Sync environments lets participating viewers share built-in room, lighting and curtain choices. Your personal photos stay private. Leave SharePlay to stop participating.
 
 ## Diagnostics and feedback
 
-Plex diagnostics contacts Plex and, when signed in, can check server connectivity and library access. Opening synchronization diagnostics can exchange playback state and position with SharePlay participants. Playback reports and feedback can include app and visionOS versions, playback format, buffering, network and synchronization measurements, memory use and thermal state.
+Plex diagnostics contacts Plex and, when signed in, can check server connectivity and library access. An optional extended performance test measures app memory, thermal conditions and, when available, GPU timing for packed 3D video. Its summary stays in memory on your headset until cleared, replaced or the app quits. Playback reports and feedback can include app and visionOS versions, playback format, buffering, network and synchronization measurements, memory use and thermal state.
 
 Review the text before choosing Save or Share. Your typed comments are included as written. Avoid names, passwords, links and server details. The chosen recipient or service controls its copy. Apple may provide separate crash reports and TestFlight feedback to the developer through its own services.
 
