@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="application-name" content="Watch Together">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Share a movie over SharePlay, explore 23 rooms and play the included Orbit short.">
+  <title>Watch Together for Apple Vision Pro</title>
+  <link rel="icon" href="assets/icon.webp" type="image/webp">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body class="home">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="wrap">
+    <a class="brand" href="index.html">
+      <img src="assets/icon.webp" alt="" width="46" height="46">Watch Together
+    </a>
+    <nav aria-label="Main"><a href="index.html" aria-current="page">Overview</a> <a href="releases/index.html">Release notes</a> <a href="privacy/index.html">Privacy</a> <a href="support/index.html">Support</a></nav>
+  </header>
+  <main id="main" class="wrap">
+    <section class="hero" aria-labelledby="intro">
+      <div class="art">
+        <img id="scene" src="assets/Maldives.webp" fetchpriority="high" alt="Orbit playing on the open terrace of Maldives Villa at sunset." width="1280" height="720">
+        <button class="expand glass" hidden aria-haspopup="dialog">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5m-5 11h5v-5m-11 5H4v-5"/></svg>
+          <span aria-live="polite">Maldives Villa</span>
+        </button>
+      </div>
+      <div class="intro">
+        <p class="label">
+          <svg viewBox="0 0 36 22" aria-hidden="true"><path d="M3 5Q5 2 18 2t15 3c3 4 1 14-4 15-5 1-7-5-11-5s-6 6-11 5C2 19 0 9 3 5Z"/><path d="M7 8c3-2 6-2 9-2"/></svg>
+          For Apple Vision Pro
+        </p>
+        <h1 id="intro">Movie night,<br><em>in sync.</em></h1>
+        <p class="lead">Watch your Plex library or personal videos together with SharePlay. When one of you pauses, the movie pauses for both.</p>
+        <div class="actions">
+          <a href="assets/Orbit.mp4" class="pill" id="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 4Q5 1 8 3L21 11Q23 12 21 13L8 21Q5 23 5 20Z"/></svg>Play Orbit <span>0:30</span></a>
+          <a href="#start" class="how">How it works <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="rooms" aria-label="Environment previews">
+      <div class="row">
+        <h2>Explore the rooms</h2>
+        <div class="arrows" hidden>
+          <span id="count">01 / 23</span>
+          <button class="circle" aria-label="Previous room" data-step="-1"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button>
+          <button class="circle" aria-label="Next room" data-step="1"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
+        </div>
+      </div>
+      <div class="strip">
+        <a href="assets/Maldives.webp" aria-current="true"><img src="assets/Maldives.webp" alt="" loading="lazy" width="1280" height="720">Maldives Villa</a>
+        <a href="assets/Palace.webp"><img src="assets/Palace.webp" alt="" loading="lazy" width="1280" height="720">Golden Palace</a>
+        <a href="assets/Ryokan.webp"><img src="assets/Ryokan.webp" alt="" loading="lazy" width="1280" height="720">Snowbound Ryokan</a>
+        <a href="assets/Reef.webp"><img src="assets/Reef.webp" alt="" loading="lazy" width="1280" height="720">Reef Observatory</a>
+        <a href="assets/Tokyo.webp"><img src="assets/Tokyo.webp" alt="" loading="lazy" width="1280" height="720">Tokyo After Rain</a>
+        <a href="assets/Lodge.webp"><img src="assets/Lodge.webp" alt="" loading="lazy" width="1280" height="720">Fjord House</a>
+        <a href="assets/Station.webp"><img src="assets/Station.webp" alt="" loading="lazy" width="1280" height="720">Orbital Station</a>
+        <a href="assets/Kyoto.webp"><img src="assets/Kyoto.webp" alt="" loading="lazy" width="1280" height="720">Kyoto Retreat</a>
+        <a href="assets/Horizon.webp"><img src="assets/Horizon.webp" alt="" loading="lazy" width="1280" height="720">Horizon XL</a>
+        <a href="assets/Yacht.webp"><img src="assets/Yacht.webp" alt="" loading="lazy" width="1280" height="720">Sunset Yacht</a>
+        <a href="assets/Pines.webp"><img src="assets/Pines.webp" alt="" loading="lazy" width="1280" height="720">Misty Pines</a>
+        <a href="assets/Auditorium.webp"><img src="assets/Auditorium.webp" alt="" loading="lazy" width="1280" height="720">Grand Auditorium</a>
+        <a href="assets/Santorini.webp"><img src="assets/Santorini.webp" alt="" loading="lazy" width="1280" height="720">Santorini Terrace</a>
+        <a href="assets/Penthouse.webp"><img src="assets/Penthouse.webp" alt="" loading="lazy" width="1280" height="720">Manhattan Penthouse</a>
+        <a href="assets/Chalet.webp"><img src="assets/Chalet.webp" alt="" loading="lazy" width="1280" height="720">Swiss Thunderstorm</a>
+        <a href="assets/ScreeningRoom.webp"><img src="assets/ScreeningRoom.webp" alt="" loading="lazy" width="1280" height="720">The Screening Room</a>
+        <a href="assets/Desert.webp"><img src="assets/Desert.webp" alt="" loading="lazy" width="1280" height="720">Desert Stars</a>
+        <a href="assets/Alpine.webp"><img src="assets/Alpine.webp" alt="" loading="lazy" width="1280" height="720">Alpine Lake</a>
+        <a href="assets/Garden.webp"><img src="assets/Garden.webp" alt="" loading="lazy" width="1280" height="720">Lantern Garden</a>
+        <a href="assets/Cinema.webp"><img src="assets/Cinema.webp" alt="" loading="lazy" width="1280" height="720">Grand Cinema</a>
+        <a href="assets/Lunar.webp"><img src="assets/Lunar.webp" alt="" loading="lazy" width="1280" height="720">Lunar Observatory</a>
+        <a href="assets/Loft.webp"><img src="assets/Loft.webp" alt="" loading="lazy" width="1280" height="720">Skyline Loft</a>
+        <a href="assets/Cove.webp"><img src="assets/Cove.webp" alt="" loading="lazy" width="1280" height="720">Sunset Cove</a>
+      </div>
+      <p class="fine">Room previews are renders of the app’s 3D environments. The view on your headset may differ.</p>
+    </section>
+
+    <section id="start" class="feature">
+      <p class="label">How it works</p>
+      <h2>Your first movie night</h2>
+      <ol class="columns">
+        <li><span>01</span><h3>Choose a film</h3><p>Start with Orbit, included on both headsets. For your own movies, sign in to the same Plex library or open a matching copy from Files or an SMB drive.</p></li>
+        <li><span>02</span><h3>Invite a friend</h3><p>Choose SharePlay, then invite the other viewer nearby or over FaceTime. Each headset plays its own stream. You can even sit in different rooms.</p></li>
+        <li><span>03</span><h3>Start together</h3><p>Choose <strong>I’m ready</strong> on both headsets. After the countdown, either of you can pause, resume or skip ahead. Your volume and seat stay yours.</p></li>
+      </ol>
+      <a class="more" href="support/index.html">Get setup help <span aria-hidden="true">→</span></a>
+    </section>
+
+    <section class="feature">
+      <p class="label">Included in the app</p>
+      <h2>From a screen to a full view</h2>
+      <div class="columns">
+        <div><img loading="lazy" src="assets/Depth.webp" alt=""><h3>Depth check · 3D</h3><p>Look straight ahead. The left and right eyes see slightly different pictures, giving the scene depth.</p></div>
+        <div><img loading="lazy" src="assets/LookAround.webp" alt=""><h3>Look Around · 180°</h3><p>Follow the lanterns from side to side. The film fills the half of the world in front of you.</p></div>
+        <div><img loading="lazy" src="assets/AllAround.webp" alt=""><h3>All Around · 360°</h3><p>Find the ringed planet ahead, then turn to discover the eclipse behind you.</p></div>
+      </div>
+      <p class="fine">In development for visionOS 26 or later. All four demos work without a Plex account.</p>
+      <a class="more" href="releases/index.html">Read the release notes <span aria-hidden="true">→</span></a>
+    </section>
+    <dialog id="viewer" aria-labelledby="caption">
+      <div class="row">
+        <h2 id="caption" aria-live="polite"></h2>
+        <div class="arrows" hidden>
+          <button class="circle" aria-label="Previous room" data-step="-1"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button>
+          <button class="circle" aria-label="Next room" data-step="1"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
+        </div>
+        <button class="circle" aria-label="Close preview" autofocus><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></svg></button>
+      </div>
+      <img id="preview" alt="" hidden>
+      <video hidden preload="none" playsinline controls poster="assets/Orbit.webp" src="assets/Orbit.mp4" aria-label="Orbit, a 30-second animated solar system with a running clock"></video>
+    </dialog>
+    <script src="gallery.js"></script>
+  </main>
+  <footer class="wrap">
+    <div>
+      <a class="brand" href="index.html"><img width="34" height="34" alt="" src="assets/icon.webp">Watch Together</a>
+      <nav aria-label="Footer"><a href="index.html" aria-current="page">Overview</a> <a href="releases/index.html">Release notes</a> <a href="privacy/index.html">Privacy</a> <a href="support/index.html">Support</a></nav>
+    </div>
+    <p>Independent software for Apple Vision Pro. Watch Together is unaffiliated with Apple or Plex.</p>
+  </footer>
+</body>
+</html>
