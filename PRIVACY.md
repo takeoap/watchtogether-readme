@@ -20,7 +20,7 @@ Turn the switch off to stop new updates. Signing out or switching profiles turns
 
 ## Files, subtitles and photos
 
-The app reads videos, subtitle files and panoramas you choose. A file provider may download content or record access. The app holds imported subtitles and personal panoramas in memory for the relevant movie or room. It does not add these files to the shared session or save copies in play history.
+The app reads videos, subtitle files and panoramas you choose. The SMB browser matches SRT names from the folder listing. It retrieves subtitle content only when you choose a file. A file provider may download content or record access. The app holds imported subtitles and personal panoramas in memory for the relevant movie or room. It does not add these files to the shared session or save copies in play history.
 
 To identify a movie from Files or SMB, the app calculates a fingerprint from the file size and samples of the video. This lets it recognize the same copy for playback settings, recovery and SharePlay without saving a path. A fingerprint can identify a matching copy.
 
@@ -38,13 +38,17 @@ Save SMB positions on this headset is on by default. Up to 100 fingerprints and 
 
 Recover interrupted movies is on by default. One local snapshot holds a media ID or fingerprint, time, duration, viewing mode and a local profile ID for Plex. Recovery expires after 24 hours. Dismiss the offer, close or finish the movie, or turn off recovery in About & privacy to clear the snapshot.
 
+Continue watching together is off by default. When enabled in Movie Night, the app keeps the last shared position and Plex media IDs or a file fingerprint on this headset. The record includes a local profile ID for Plex or an indication of whether the file came from SMB. It contains no viewer list, title or file path. You can review it in a new lobby. Checking a Plex offer requests the title from your server. Only choosing Propose sends the selection and position to the new group.
+
+Turn off Continue watching together or choose Forget position to delete this record. Finishing the shared title or deleting the matching local history entry also removes it. Changing Plex profiles or signing out removes a Plex offer. Turning off SMB positions excludes SMB offers.
+
 ## Viewing preferences
 
 Playback, volume, language, room and accessibility preferences stay in the app’s local settings until changed or cleared. Rename or delete named room setups in Favorites or Presets. Remember movie settings is on by default and associates video format, eye order and screen settings with up to 100 file fingerprints or hashed Plex profile and media IDs. Disable this feature or clear its saved settings in Movie options → Playback. Clearing history alone keeps these preferences.
 
 ## Watching together with SharePlay
 
-Apple provides SharePlay and spatial seating. Participants receive a demo selection, Plex server and media IDs or a file fingerprint, plus playback timing, readiness, nominations and votes. Each person opens their own stream. Group messages exclude sign-ins, stream URLs, file paths and the video itself. The app uses session participant IDs and seating status to coordinate the group. The shared watchlist lasts for the session.
+Apple provides SharePlay and spatial seating. Participants receive a demo selection, Plex server and media IDs or a file fingerprint, plus playback timing, readiness, nominations and votes. Each person opens their own stream. Group messages exclude sign-ins, stream URLs, file paths and the video itself. The app uses session participant IDs and seating status to coordinate the group. The shared watchlist lasts for the session. Saving a shared bookmark sends a playback time to the group. Bookmarks stay in memory for that movie in the current session. Your bookmarks are removed when you leave.
 
 During shared playback, the headsets exchange playback positions and player states about every five seconds to estimate synchronization and show buffering. For Plex titles, the viewer coordinating the start also receives each participant’s choice about automatically skipping intros. A shared automatic skip requires everyone to opt in. Local intro skipping and sharing that preference are separate settings, both off by default.
 
@@ -52,7 +56,7 @@ If you send a reaction or VR pointer, others receive the emoji or selected video
 
 ## Diagnostics and feedback
 
-Plex diagnostics contacts Plex and, when signed in, can check server connectivity and library access. An optional extended performance test measures app memory, thermal conditions and, when available, GPU timing for packed 3D video. Its summary stays in memory on your headset until cleared, replaced or the app quits. Playback reports and feedback can include app and visionOS versions, playback format, buffering, network and synchronization measurements, memory use and thermal state.
+Plex diagnostics contacts Plex and, when signed in, can check server connectivity and library access. An optional extended performance test measures app memory, thermal conditions and, when available, GPU timing for packed 3D video. Its summary stays in memory on your headset until cleared, replaced or the app quits. After the test you can review its totals and choose to save or share them. This export excludes movie titles, file locations and session identifiers. Playback reports and feedback can include app and visionOS versions, playback format, buffering, network and synchronization measurements, memory use and thermal state.
 
 Review the text before choosing Save or Share. Your typed comments are included as written. Avoid names, passwords, links and server details. The chosen recipient or service controls its copy. Apple may provide separate crash reports and TestFlight feedback to the developer through its own services.
 
