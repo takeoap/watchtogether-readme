@@ -51,7 +51,7 @@
         <p>No. Watch Together uses Apple SharePlay between two Vision Pros. It can’t join a Plex Watch Together room or invite someone using the Plex TV app.</p>
       </details>
       <details><summary>Can I play movies from a NAS without Plex?</summary>
-        <p>Yes. Choose SMB drive on a trusted home network and open a compatible MP4, MOV or M4V. The built-in browser supports SMB 2.0.2 and 2.1 without stream encryption. Use a read-only account. For a drive that requires SMB 3, keep its security settings and serve the folder through Plex.</p>
+        <p>Yes. Choose SMB drive on a trusted home network and open a compatible MP4, MOV, M4V or indexed MKV. The built-in browser supports SMB 2.0.2 and 2.1 without stream encryption. Use a read-only account. For a drive that requires SMB 3, keep its security settings and serve the folder through Plex.</p>
       </details>
       <details><summary>Can I use subtitles on my drive?</summary>
         <p>Keep Film.srt or a language variant such as Film.en.srt beside Film.mp4. Under Audio and subtitles, select This title and expand From this SMB folder. Only your headset loads the track you choose.</p>
@@ -62,11 +62,17 @@
       <details><summary>What’s the difference between 3D, 180° and 360°?</summary>
         <p>3D gives the picture depth, even on a flat movie screen. A 180° video fills the space in front of you. A 360° video includes the view behind you. Try Depth check, follow the lanterns in Look Around, then find the eclipse in All Around.</p>
       </details>
+      <details><summary>How do I leave VR and keep watching?</summary>
+        <p>Tap the movie, then tap the Back arrow above the controls on the left. Packed 3D movies show one eye in 2D inside the player. In Movie options → Playback you can choose 3D for the window. If you opened a movie from an SMB drive on your own, tap Back again to return to its folder.</p>
+      </details>
       <details><summary>Do we have to sit in the same virtual room?</summary>
         <p>No. Each viewer can choose a window or one of 23 rooms. To share room and lighting changes, both viewers can turn on Sync environments under Movie Night. Your seat, screen size and movie volume stay personal.</p>
       </details>
+      <details><summary>How do I adjust movie volume?</summary>
+        <p>In a room or VR, tap the speaker above the controls on the right. You can mute or adjust the movie on your headset while other viewers keep their own level. In a window, use the upper-right speaker or Apple’s volume slider. When Apple’s slider is showing, you can also change the saved movie level under Movie options → Playback.</p>
+      </details>
       <details><summary>How do I bring the controls back?</summary>
-        <p>Look at the movie and pinch once. During playback, the window toolbar hides after four seconds and the immersive controls after eight. To keep them visible, open Movie options, choose Playback and turn off auto-hide.</p>
+        <p>Look at the movie and pinch once. During playback, the window toolbar and immersive controls hide after five seconds of inactivity. The demo controls stay visible until you hide them. To keep them visible, open Movie options, choose Playback and turn off auto-hide.</p>
       </details>
       <details><summary>Can I skip TV intros automatically?</summary>
         <p>While watching Plex, open Movie options → Playback. Choose whether to skip intros alone or during SharePlay. The server must provide an intro marker. Everyone must opt in for a shared automatic skip. You can rewind to watch the intro again.</p>
@@ -79,7 +85,7 @@
       </details>
       <h2>When something goes wrong</h2>
       <p><strong>Plex isn’t connecting.</strong> Open Help &amp; feedback → Plex diagnostics → Run checks. Confirm that visionOS allows Local Network access and that the selected profile can open the library.</p>
-      <p><strong>A movie won’t start.</strong> Try the title on each headset separately. For Plex, try a lower streaming quality. For Files or SMB, try a compatible H.264 or HEVC movie with AAC audio. A file extension alone doesn’t guarantee playback.</p>
+      <p><strong>A movie won’t start.</strong> Try the title on each headset separately. For Plex, try a lower streaming quality. For Files or SMB, try a compatible H.264 or HEVC movie with AAC audio. For eligible HEVC files, Automatic can retry with a compatible header without changing the source file. If you hear audio without a picture, choose Compatibility in the file preview. A missing decoder may require another version or Plex server conversion.</p>
       <p><strong>SharePlay is waiting.</strong> Check that both people have opened the same title, then choose I’m ready on each headset. If the session offers Retry, tap it. For persistent issues, start a new session with Orbit.</p>
       <h2>Contact the developer</h2>
       <p>Beta testers can open TestFlight, choose Watch Together and tap <strong>Send Beta Feedback</strong>. Include the app build, visionOS version and what you did just before the problem. Review any diagnostic report or screenshot first.</p>
