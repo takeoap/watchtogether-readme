@@ -53,6 +53,9 @@
       <details><summary>Can I play movies from a NAS without Plex?</summary>
         <p>Yes. Choose SMB drive on a trusted home network and open a compatible MP4, MOV, M4V or indexed MKV. The built-in browser supports SMB 2.0.2 and 2.1 without stream encryption. Use a read-only account. For a drive that requires SMB 3, keep its security settings and serve the folder through Plex.</p>
       </details>
+      <details><summary>How do I return to the same place in an SMB folder?</summary>
+        <p>When watching solo, tap Back to return to the movie in your list or thumbnail grid. If you’re in VR, tap Back once to leave VR and again to return to the folder. Your search, sort order and filters stay in place. The browser remembers your scroll position for this visit, even when play history is off.</p>
+      </details>
       <details><summary>Can I use subtitles on my drive?</summary>
         <p>Keep Film.srt or a language variant such as Film.en.srt beside Film.mp4. Under Audio and subtitles, select This title and expand From this SMB folder. Only your headset loads the track you choose.</p>
       </details>
@@ -61,6 +64,12 @@
       </details>
       <details><summary>What’s the difference between 3D, 180° and 360°?</summary>
         <p>3D gives the picture depth, even on a flat movie screen. A 180° video fills the space in front of you. A 360° video includes the view behind you. Try Depth check, follow the lanterns in Look Around, then find the eclipse in All Around.</p>
+      </details>
+      <details><summary>How do I zoom or reset my view in VR?</summary>
+        <p>Look at the movie and pinch with both hands. Spread them apart to zoom in or bring them together to zoom out. You can also use the Zoom slider in VR settings. Hold the Digital Crown to recenter, or choose Reset view to return to 100% zoom and clear your viewing adjustments. This only changes your headset.</p>
+      </details>
+      <details><summary>What if a close object looks doubled in VR?</summary>
+        <p>Pause and check Video format in VR settings. Choose the layout that matches the movie. If depth looks reversed, try Swap eyes. For a packed 3D picture, adjust 3D alignment in small steps. Choose 2D for one eye’s view if the image stays doubled. Stop if viewing feels uncomfortable.</p>
       </details>
       <details><summary>How do I leave VR and keep watching?</summary>
         <p>Tap the movie, then tap the Back arrow above the controls on the left. Packed 3D movies show one eye in 2D inside the player. In Movie options → Playback you can choose 3D for the window. If you opened a movie from an SMB drive on your own, tap Back again to return to its folder.</p>
@@ -88,7 +97,8 @@
       </details>
       <h2>When something goes wrong</h2>
       <p><strong>Plex isn’t connecting.</strong> Open Help &amp; feedback → Plex diagnostics → Run checks. Confirm that visionOS allows Local Network access and that the selected profile can open the library.</p>
-      <p><strong>A movie won’t start.</strong> Try the title on each headset separately. For Plex, try a lower streaming quality. For Files or SMB, try a compatible H.264 or HEVC movie with AAC audio. For eligible HEVC files, Automatic can retry with a compatible header without changing the source file. If you hear audio without a picture, choose Compatibility in the file preview. A missing decoder may require another version or Plex server conversion.</p>
+      <p><strong>The picture disappeared in a room or VR.</strong> Tap to show the controls, open Playback and choose Refresh picture. This reconnects your display without moving the movie clock or interrupting the other viewer.</p>
+      <p><strong>A movie won’t start.</strong> Try the title on each headset separately. For Plex, try a lower streaming quality. For Files or SMB, try a compatible H.264 or HEVC movie with AAC audio. For eligible HEVC files, Automatic prefers a compatible header in VR and can try the other header once. This leaves the original file unchanged. If you hear audio without a picture, open Playback and try the other HEVC header if available. For SMB and Files, Playback Report can show the HEVC profile, level, bit depth and chroma format. A missing decoder may require another version or Plex server conversion.</p>
       <p><strong>SharePlay is waiting.</strong> Check that both people have opened the same title, then choose I’m ready on each headset. If the session offers Retry, tap it. For persistent issues, start a new session with Orbit.</p>
       <h2>Contact the developer</h2>
       <p>Beta testers can open TestFlight, choose Watch Together Cinema and tap <strong>Send Beta Feedback</strong>. Include the app build, visionOS version and what you did just before the problem. Review any diagnostic report or screenshot first.</p>
