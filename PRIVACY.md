@@ -1,6 +1,6 @@
 # Watch Together privacy policy
 
-Updated December 19, 2026
+Updated December 20, 2026
 
 Watch Together is an independent video player for Apple Vision Pro. You can watch the included demos and open files without a Plex account. The developer does not operate a viewing history service, use advertising trackers or receive automatic playback reports from the app.
 
@@ -14,9 +14,9 @@ Your selected server receives authenticated requests for searches, library detai
 
 ## Plex watch progress
 
-The app reads Continue Watching from Plex. Sending watch progress is off by default. Enable Update Plex watch progress in library settings or Movie options → Playback for your current Plex sign-in and profile. The app then sends the server the title ID, session, duration, playback state and position so you can resume on other devices. Plex may update watched status.
+The app reads Continue Watching from Plex. When you play a Plex movie or episode, the app sends your server the title ID, session, duration, playback state and position by default. Plex can use these updates to let you resume on other devices and to update watched status. Files and SMB playback do not send progress to Plex.
 
-Turn the switch off to stop new updates. Signing out or switching profiles turns reporting off and cancels queued updates. To resume reporting after a profile change or an upgrade from 0.9.5 or earlier, enable it again. These actions cannot withdraw information already received by the server. Files and SMB playback do not send progress to Plex.
+Turn off Update Plex watch progress in library settings or Movie options → Playback to stop sending updates. The app remembers this choice across restarts for your current sign-in. Turning updates off, signing out or switching profiles cancels queued updates. These actions cannot withdraw information already received by the server. A new sign-in or profile starts with updates on. If you upgrade from a version that only saved the on setting, updates also start on.
 
 ## Files, subtitles and photos
 
@@ -26,9 +26,11 @@ To identify a movie from Files or SMB, the app calculates a fingerprint from the
 
 ## Network drives
 
-Local Network access lets the app reach your Plex server and the SMB drives you specify. You can change this permission in visionOS Settings. An SMB server receives authentication requests, folder listings and requests to read your selected files. SMB 2 streams are unencrypted. Use a trusted network and a read-only account.
+Local Network access lets the app reach your Plex server and the SMB drives you specify. You can change this permission in visionOS Settings. An SMB server receives authentication requests, folder listings and requests to read your selected files. If you switch from the default list to thumbnails, the app also requests parts of visible movies from the drive to make preview images. It keeps these images in memory for that browser session. SMB 2 streams are unencrypted. Use a trusted network and a read-only account.
 
-Save sign-in is off by default. If enabled, the app stores one drive connection, including server, share, username, domain and password, in this device’s Keychain. Close the movie, disconnect and choose Forget in the drive browser to remove the saved sign-in. Signing out of Plex leaves the drive sign-in intact.
+Save sign-in is off by default. For each connection you choose to save, the app keeps the server, share, optional subfolder, username, domain and password in this device’s Keychain. Choose Forget from that drive’s menu to remove it. Signing out of Plex leaves saved drives intact. An open movie keeps its connection in memory until closed. The app uses the selected folder and filter in memory to take you back while watching. These details stay on this device.
+
+If you choose a default projection for untagged SMB videos, the app stores the preference locally under a hash of the server, domain, username and folder components. The hash excludes the password. You can reset this preference to Automatic from the folder menu. It is independent of Plex and saved sign-ins.
 
 ## History and recovery on this headset
 
@@ -36,7 +38,7 @@ Play history keeps titles in memory until you quit. In Movie options → History
 
 Save SMB positions on this headset is on by default. Up to 100 fingerprints and resume positions are stored separately from titles. Switch it off in the drive browser to stop saving and using positions and exclude SMB from recovery. Open Play history to remove individual entries, clear a source or clear all. Removing an SMB entry also clears its saved position. Removing local history leaves the original files and Plex account history unchanged.
 
-Recover interrupted movies is on by default. One local snapshot holds a media ID or fingerprint, time, duration, viewing mode and a local profile ID for Plex. Recovery expires after 24 hours. Dismiss the offer, close or finish the movie, or turn off recovery in About & privacy to clear the snapshot.
+Recover interrupted movies is on by default. One local snapshot holds a media ID or fingerprint, time, duration, viewing mode and a local profile ID for Plex. For a saved drive it can also include the shortcut ID and hashes of the connection details (excluding the password), folder names and filename. These let the app match names in folder listings without keeping the readable path in the snapshot. Choosing Find last movie or Resume contacts that saved drive. The app checks the file fingerprint before applying the interrupted position. Recovery expires after 24 hours. Choose Home or Open Plex on the offer, close or finish the movie, or turn off recovery in About & privacy to clear the snapshot.
 
 Continue watching together is off by default. When enabled in Movie Night, the app keeps the last shared position and Plex media IDs or a file fingerprint on this headset. The record includes a local profile ID for Plex or an indication of whether the file came from SMB. It contains no viewer list, title or file path. You can review it in a new lobby. Checking a Plex offer requests the title from your server. Only choosing Propose sends the selection and position to the new group.
 
@@ -44,7 +46,7 @@ Turn off Continue watching together or choose Forget position to delete this rec
 
 ## Viewing preferences
 
-Playback, volume, language, room and accessibility preferences stay in the app’s local settings until changed or cleared. Rename or delete named room setups in Favorites or Presets. Remember movie settings is on by default and associates video format, eye order and screen settings with up to 100 file fingerprints or hashed Plex profile and media IDs. Disable this feature or clear its saved settings in Movie options → Playback. Clearing history alone keeps these preferences.
+Playback, volume, language, room and accessibility preferences stay in the app’s local settings until changed or cleared. Rename or delete named room setups in Favorites or Presets. Remember movie settings is on by default and associates video format, eye order and screen settings with up to 100 file fingerprints or hashed Plex profile and media IDs. If you choose Subtitles next time, the app also stores a language and whether the track is forced, or Off. This preference stays on your headset and is never sent to Plex or other viewers. Disable this feature or clear its saved settings in Movie options → Playback. Clearing history alone keeps these preferences.
 
 ## Watching together with SharePlay
 
@@ -56,7 +58,7 @@ If you send a reaction or VR pointer, others receive the emoji or selected video
 
 ## Diagnostics and feedback
 
-Plex diagnostics contacts Plex and, when signed in, can check server connectivity and library access. An optional extended performance test measures app memory, thermal conditions and, when available, GPU timing for packed 3D video. Its summary stays in memory on your headset until cleared, replaced or the app quits. After the test you can review its totals and choose to save or share them. This export excludes movie titles, file locations and session identifiers. Playback reports and feedback can include app and visionOS versions, playback format, buffering, network and synchronization measurements, memory use and thermal state.
+Plex diagnostics contacts Plex and, when signed in, can check server connectivity and library access. An optional extended performance test measures app memory, thermal conditions and, when available, GPU timing for packed 3D video. Its summary stays in memory on your headset until cleared, replaced or the app quits. After the test you can review its totals and choose to save or share them. This export excludes movie titles, file locations and session identifiers. Playback reports and feedback can include app and visionOS versions, playback format, projection, video output status, buffering, network and synchronization measurements, memory use and thermal state.
 
 Review the text before choosing Save or Share. Your typed comments are included as written. Avoid names, passwords, links and server details. The chosen recipient or service controls its copy. Apple may provide separate crash reports and TestFlight feedback to the developer through its own services.
 
