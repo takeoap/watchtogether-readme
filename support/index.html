@@ -51,13 +51,28 @@
         <p>No. Watch Together Cinema uses Apple SharePlay between two Vision Pros. It can’t join a Plex Watch Together room or invite someone using the Plex TV app.</p>
       </details>
       <details><summary>Can I play movies from a NAS without Plex?</summary>
-        <p>Yes. Choose SMB drive on a trusted home network and open a compatible MP4, MOV, M4V or indexed MKV. The built-in browser supports SMB 2.0.2 and 2.1 without stream encryption. Use a read-only account. For a drive that requires SMB 3, keep its security settings and serve the folder through Plex.</p>
+        <p>Yes. Choose SMB drive on a trusted home network. For a local file choose Open movie file. You can watch alone without a Plex account or SharePlay. The built-in browser supports SMB 2.0.2 and 2.1 without stream encryption. Use a read-only account. For a drive that requires SMB 3, keep its security settings and serve the folder through Plex.</p>
+      </details>
+      <details><summary>Which playback engine should I use for Files or SMB?</summary>
+        <p>In development build 24, start with <strong>Automatic</strong>. For MP4, MOV, M4V and compatible indexed MKV, it tries Apple Native first. If the headset reports a decoding failure, Automatic can retry with Enhanced, then Software. AVI, WebM, TS, MTS, M2TS, MPG, MPEG, FLV, WMV and ASF start with Enhanced. The SMB browser marks these files Solo only. Some MKVs also need Enhanced when the native format check fails.</p>
+        <p>To choose an engine yourself, use Playback engine in the movie preview or tap the chart button (Playback and spatial seating) while watching alone. Apple Native keeps the original video quality when compatible. Enhanced uses hardware decoding when available. Software decodes on the CPU. A manual choice applies to this selection. Opening another file starts with Automatic.</p>
+        <p>For SharePlay, both viewers need matching copies that work with Apple Native. Plex handles its own Direct Play and server conversion settings independently.</p>
+      </details>
+      <details><summary>What happens to my movie with Enhanced or Software?</summary>
+        <p>FFmpeg converts short sections in memory on your headset as you play or seek. Your original file stays unchanged. The video becomes 8-bit SDR H.264 at up to 4,096 pixels per side, 8,388,608 pixels per frame and 60 fps. Audio becomes stereo AAC. HDR, native multiview 3D and surround sound are lost. A side-by-side or over-under video can still show depth.</p>
+        <p>These engines can try HEVC, H.264, AV1, VP8, VP9, MPEG, VC-1, WMV and ProRes, with audio including DTS, TrueHD, AC-3, AAC, Opus and FLAC. A listed codec doesn’t guarantee playback. Large VR movies can lose detail, drain the battery, stutter or fail. If that happens, try a smaller copy or use Plex server conversion.</p>
+      </details>
+      <details><summary>How can I resume from play history?</summary>
+        <p>In build 24, open Play history from Home, the Plex settings menu or a drive. You can also choose Movie options → History. When watching alone, choose Resume or Play again. The folder button opens the enclosing SMB folder or asks Files to show the original location. A file provider may ask you to select the file again.</p>
+        <p>A saved SMB connection lets you return directly. For an unsaved connection, open History while connected to the drive. Older entries may require you to find the movie or open its Plex library or season first.</p>
+        <p>When available, a frame from the movie appears beside the title. Expand the lock row and enable Keep titles after quitting to keep titles, links and previews on this headset between launches. Anyone using the headset may see Files and SMB entries. Turning this off removes the stored list, links and previews. SMB positions have a separate setting.</p>
       </details>
       <details><summary>How do I return to the same place in an SMB folder?</summary>
         <p>When watching solo, tap Back to return to the movie in your list or thumbnail grid. If you’re in VR, tap Back once to leave VR and again to return to the folder. Your search, sort order and filters stay in place. The browser remembers your scroll position for this visit, even when play history is off.</p>
       </details>
       <details><summary>Can I use subtitles on my drive?</summary>
-        <p>Keep Film.srt or a language variant such as Film.en.srt beside Film.mp4. Under Audio and subtitles, select This title and expand From this SMB folder. Only your headset loads the track you choose.</p>
+        <p>Keep a matching file such as Film.en.srt beside Film.mp4. Under Audio and subtitles, select This title and expand From this SMB folder. To choose a separate file manually, select Import from Files. Only your headset loads the track you choose.</p>
+        <p>Build 24 also reads ASS and SSA dialogue as plain text and uncropped Blu-ray PGS images from .sup or .pgs files up to 4096 × 2160. Text files can be up to 4 MiB and PGS up to 64 MiB. Embedded MKV subtitles need to be saved as separate files first.</p>
       </details>
       <details><summary>How can I adjust my seat and screen?</summary>
         <p>In a built-in room, open Screen and room → Screen → Calibrate cinema. Preview distance, curvature when available, width and eye height. Choose Apply to save your setup or Cancel to discard the preview.</p>
@@ -98,7 +113,8 @@
       <h2>When something goes wrong</h2>
       <p><strong>Plex isn’t connecting.</strong> Open Help &amp; feedback → Plex diagnostics → Run checks. Confirm that visionOS allows Local Network access and that the selected profile can open the library.</p>
       <p><strong>The picture disappeared in a room or VR.</strong> Tap to show the controls, open Playback and choose Refresh picture. This reconnects your display without moving the movie clock or interrupting the other viewer.</p>
-      <p><strong>A movie won’t start.</strong> Try the title on each headset separately. For Plex, try a lower streaming quality. For Files or SMB, try a compatible H.264 or HEVC movie with AAC audio. For eligible HEVC files, Automatic prefers a compatible header in VR and can try the other header once. This leaves the original file unchanged. If you hear audio without a picture, open Playback and try the other HEVC header if available. For SMB and Files, Playback Report can show the HEVC profile, level, bit depth and chroma format. A missing decoder may require another version or Plex server conversion.</p>
+      <p><strong>I hear sound but the picture stays black.</strong> When watching a file alone in build 24, tap the chart button and try Enhanced, then Software. Automatic may keep playing if the system reports no error. For eligible HEVC files, Apple Native also offers a different HEVC header without re-encoding. In VR, check Projection and Eye layout in the movie preview.</p>
+      <p><strong>A movie won’t start.</strong> Check that Files or the drive can still open the original. A decoder change cannot fix lost network access. For Plex, try a lower streaming quality. For SharePlay, try the title on each headset separately. Playback Report can show the engine, codec and track dimensions when available.</p>
       <p><strong>SharePlay is waiting.</strong> Check that both people have opened the same title, then choose I’m ready on each headset. If the session offers Retry, tap it. For persistent issues, start a new session with Orbit.</p>
       <h2>Contact the developer</h2>
       <p>Beta testers can open TestFlight, choose Watch Together Cinema and tap <strong>Send Beta Feedback</strong>. Include the app build, visionOS version and what you did just before the problem. Review any diagnostic report or screenshot first.</p>

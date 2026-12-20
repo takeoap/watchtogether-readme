@@ -20,7 +20,9 @@ Turn off Update Plex watch progress in library settings or Movie options → Pla
 
 ## Files, subtitles and photos
 
-The app reads videos, subtitle files and panoramas you choose. The SMB browser matches SRT names from the folder listing. It retrieves subtitle content only when you choose a file. A file provider may download content or record access. The app holds imported subtitles and personal panoramas in memory for the relevant movie or room. It does not add these files to the shared session or save copies in play history.
+The app reads videos, subtitle files and panoramas you choose. The SMB browser matches SRT, ASS, SSA and PGS subtitle names from the folder listing. It retrieves subtitle content only when you choose a file. A file provider may download content or record access. The app holds imported subtitles and personal panoramas in memory for the relevant movie or room. It does not add these files to the shared session or save copies in play history.
+
+The Enhanced and Software playback engines process your selected Files or SMB movie on the headset using FFmpeg. The app supplies the movie bytes. FFmpeg has no network access in this build. Prepared video and audio segments stay in memory. Plex playback is handled separately.
 
 To identify a movie from Files or SMB, the app calculates a fingerprint from the file size and samples of the video. This lets it recognize the same copy for playback settings, recovery and SharePlay without saving a path. A fingerprint can identify a matching copy.
 
@@ -34,7 +36,11 @@ If you choose a default projection for untagged SMB videos, the app stores the p
 
 ## History and recovery on this headset
 
-Play history keeps titles in memory until you quit. In Movie options → History, expand the lock row and enable Keep titles after quitting to save up to 100 recent titles, including filenames, sources, dates and play times. Turning this off removes the saved title list. Switching Plex profiles or signing out removes the previous profile’s local Plex entries. Other people using the headset may see Files and SMB history.
+Play history keeps titles, links to reopen movies and small preview images in memory until you quit. When available, the app makes a preview from a frame during playback. Opening the history list does not start streams. Choosing Resume or Show in folder can contact the original Plex server, drive or file provider.
+
+In Movie options → History, expand the lock row and enable Keep titles after quitting to save up to 100 recent titles, including filenames, sources, dates, times, links and available preview images. These links can include Plex server and media IDs, a Files bookmark that can preserve access to the selected file, or a saved SMB shortcut ID with hashes of folder and file names. The app stores these links and previews in protected files excluded from backup. SMB passwords are separate from history. Unsaved SMB connections can be matched in memory while connected.
+
+Turning this off removes the saved title list, links and previews. Switching Plex profiles or signing out removes the previous profile’s local Plex entries. Other people using the headset may see Files and SMB history and previews.
 
 Save SMB positions on this headset is on by default. Up to 100 fingerprints and resume positions are stored separately from titles. Switch it off in the drive browser to stop saving and using positions and exclude SMB from recovery. Open Play history to remove individual entries, clear a source or clear all. Removing an SMB entry also clears its saved position. Removing local history leaves the original files and Plex account history unchanged.
 
