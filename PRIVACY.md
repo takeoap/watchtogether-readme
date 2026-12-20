@@ -1,8 +1,8 @@
-# Watch Together privacy policy
+# Watch Together Cinema privacy policy
 
 Updated December 20, 2026
 
-Watch Together is an independent video player for Apple Vision Pro. You can watch the included demos and open files without a Plex account. The developer does not operate a viewing history service, use advertising trackers or receive automatic playback reports from the app.
+Watch Together Cinema is an independent video player for Apple Vision Pro. You can watch the included demos and open files without a Plex account. The developer does not operate a viewing history service, use advertising trackers or receive automatic playback reports from the app.
 
 ## Connecting to Plex
 

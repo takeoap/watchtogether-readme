@@ -1,6 +1,6 @@
-# Watch Together for Apple Vision Pro
+# Watch Together Cinema for Apple Vision Pro
 
-Watch Together is an independent video player for visionOS 26 and later. Two people can watch the same movie over SharePlay. Either viewer can pause, resume or seek while choosing their own seat, room and volume.
+Watch Together Cinema is an independent video player for visionOS 26 and later. Two people can watch the same movie over SharePlay. Either viewer can pause, resume or seek while choosing their own seat, room and volume.
 
 [Privacy policy](PRIVACY.md) · [Ask a question or report a problem](https://github.com/takeoap/watchtogether-readme/issues/new)
 
@@ -20,4 +20,4 @@ Open **Help & feedback** in the app for setup guidance or Plex diagnostics. Beta
 
 GitHub issues are public once the website repository is public. Leave out personal information, sign-in codes, tokens, server addresses, file paths and diagnostic logs.
 
-This repository contains the website and public demo materials. Watch Together is independent of Apple and Plex.
+This repository contains the website and public demo materials. Watch Together Cinema is independent of Apple and Plex.
