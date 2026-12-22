@@ -64,7 +64,7 @@ Apple provides SharePlay and spatial seating. Participants receive a demo select
 
 During shared playback, the headsets exchange playback positions and player states about every five seconds to estimate synchronization and show buffering. For Plex titles, the viewer coordinating the start also receives each participant’s choice about automatically skipping intros. A shared automatic skip requires everyone to opt in. Local intro skipping and sharing that preference are separate settings, both off by default.
 
-If you send a reaction or VR pointer, others receive the emoji or selected video coordinates, projection and timing. The pointer does not send gaze or head position. Sync environments lets participating viewers share built-in room, lighting and curtain choices. Your personal photos stay private. Leave SharePlay to stop participating.
+If you send a reaction or VR pointer, others receive the emoji or selected video coordinates, projection and timing. The pointer does not send gaze or head position. Sync environments lets participating viewers share built-in room and lighting choices and room effects such as the curtains. Your personal photos stay private. Leave SharePlay to stop participating.
 
 ## Diagnostics and feedback
 
