@@ -20,4 +20,8 @@ Open **Help & feedback** in the app for setup guidance or Plex diagnostics. Beta
 
 GitHub issues are public, so anyone can read them. Leave out personal information, sign-in codes, tokens, server addresses, file paths and diagnostic logs.
 
+## FFmpeg source
+
+The app uses [FFmpeg](https://ffmpeg.org) under the GNU LGPL version 2.1 or later. Each [release](https://github.com/takeoap/watchtogether-readme/releases) here matches one build of the app. Its zip holds the FFmpeg source, the build script with every change, and the files to link the app again with your own version of FFmpeg.
+
 This repository contains the website and public demo materials. Watch Together Cinema is independent of Apple and Plex.

@@ -47,6 +47,7 @@
       </details>
       <details><summary>Does my friend need access to my Plex library?</summary>
         <p>Yes. For a Plex movie or episode, both viewers need access to the same server and library. Each headset signs in and streams its own copy. A SharePlay invitation doesn’t grant library access.</p>
+        <p>To stream away from the server’s home network, Plex requires a Plex Pass for the server’s owner, or a Plex Pass or Remote Watch Pass for the viewer.</p>
       </details>
       <details><summary>Can someone join from the Plex app on a TV?</summary>
         <p>No. Watch Together Cinema uses Apple SharePlay between two Vision Pros. It can’t join a Plex Watch Together room or invite someone using the Plex TV app.</p>
@@ -118,7 +119,7 @@
         <p>Look at the movie and pinch once. During playback, the window toolbar hides after five seconds of inactivity. In a room or VR, controls stay visible for ten seconds after you show or use them. Opening a submenu keeps them visible. The app requests a lower native panel. Drag its window bar to adjust it. The position stays in place between taps in the same room. In VR, recall the panel after turning to bring it back into view. The demo controls stay visible until you hide them. To keep them visible, open Movie options, choose Playback and turn off auto-hide.</p>
       </details>
       <details><summary>Can I skip TV intros automatically?</summary>
-        <p>While watching Plex, open Movie options → Playback. Choose whether to skip intros alone or during SharePlay. The server must provide an intro marker. Everyone must opt in for a shared automatic skip. You can rewind to watch the intro again.</p>
+        <p>While watching Plex, open Movie options → Playback. Choose whether to skip intros alone or during SharePlay. The server must provide an intro marker. Plex requires a Plex Pass for the server’s owner and for your account or Plex Home. Everyone must opt in for a shared automatic skip. You can rewind to watch the intro again.</p>
       </details>
       <details><summary>What does the SharePlay gap mean?</summary>
         <p>The estimate compares the headsets’ playback positions using message timing. Check each viewer’s playback state and open the chart button for individual readings. Round trip measures how long a SharePlay message and reply take. Movie download speed is separate. A delay or buffering can interrupt the estimate. For a visual check, pause the included Orbit demo and compare its clocks.</p>
@@ -132,6 +133,10 @@
       <p><strong>I hear sound but the picture stays black.</strong> In a room, open the chart panel and try Refresh picture. For a solo Plex stream, Reload Plex video reopens the movie or episode at your current position. For a file on SMB, open Playback Report before leaving the movie. If the report shows a read error, check the drive connection. For a picture failure while watching alone, try Universal, then Enhanced or Software. For eligible HEVC files, Apple Native also offers a different HEVC header without re-encoding. In VR, check Projection and Eye layout in the movie preview.</p>
       <p><strong>A movie won’t start.</strong> Check that Files or the drive can still open the original. A decoder change cannot fix lost network access. For Plex, try a lower streaming quality. For SharePlay, try the title on each headset separately. Playback Report can show the engine, codec and track dimensions when available.</p>
       <p><strong>SharePlay is waiting.</strong> Check that both people have opened the same title, then choose I’m ready on each headset. If the session offers Retry, tap it. For persistent issues, start a new session with Orbit.</p>
+      <h2 id="ffmpeg">FFmpeg source code</h2>
+      <p>Watch Together Cinema uses libraries from the <a href="https://github.com/FFmpeg/FFmpeg">FFmpeg</a> project under the GNU Lesser General Public License version 2.1 or later. The license text and copyright notices are in the app under Help &amp; feedback → About &amp; privacy.</p>
+      <p><a href="https://github.com/takeoap/watchtogether-readme/releases">Download the FFmpeg source and relink files</a> for each released build. The download has the exact FFmpeg source, our changes, the build script and the files needed to link the app with your own version of FFmpeg.</p>
+      <p>You may modify the app for your own use and reverse engineer it to debug those modifications, as section 6 of the license describes. For at least three years after you receive a build, we will also send you these files on request for no more than the cost of sending them. <a href="https://github.com/takeoap/watchtogether-readme/issues/new">Ask in a GitHub issue</a>.</p>
       <h2>Contact the developer</h2>
       <p>Beta testers can open TestFlight, choose Watch Together Cinema and tap <strong>Send Beta Feedback</strong>. Include the app build, visionOS version and what you did just before the problem. Review any diagnostic report or screenshot first.</p>
       <p>For general questions, <a href="https://github.com/takeoap/watchtogether-readme/issues/new">open a public GitHub issue</a>. Anyone can read it. Keep personal information, filenames, server addresses, sign-in codes, tokens and diagnostic logs out of public posts.</p>
@@ -143,7 +148,8 @@
       <a class="brand" href="../index.html"><img width="34" height="34" alt="" src="../assets/icon.webp">Watch Together Cinema</a>
       <nav aria-label="Footer"><a href="../index.html">Overview</a> <a href="../releases/index.html">Release notes</a> <a href="../privacy/index.html">Privacy</a> <a href="../support/index.html" aria-current="page">Support</a></nav>
     </div>
-    <p>Independent software for Apple Vision Pro. Watch Together Cinema is unaffiliated with Apple or Plex.</p>
+    <p>Independent software for Apple Vision Pro. Watch Together Cinema is not affiliated with or endorsed by Apple or Plex. Apple, Apple Vision Pro, FaceTime, SharePlay and visionOS are trademarks of Apple Inc. Plex and Plex Media Server are trademarks of Plex.</p>
+    <p>This software uses libraries from the FFmpeg project under the LGPLv2.1. <a href="../support/index.html#ffmpeg">Get the source</a>.</p>
   </footer>
 </body>
 </html>
