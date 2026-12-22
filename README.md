@@ -18,6 +18,6 @@ For your own movies, both viewers need access to the same Plex library or matchi
 
 Open **Help & feedback** in the app for setup guidance or Plex diagnostics. Beta testers can send feedback privately through TestFlight.
 
-GitHub issues are public once the website repository is public. Leave out personal information, sign-in codes, tokens, server addresses, file paths and diagnostic logs.
+GitHub issues are public, so anyone can read them. Leave out personal information, sign-in codes, tokens, server addresses, file paths and diagnostic logs.
 
 This repository contains the website and public demo materials. Watch Together Cinema is independent of Apple and Plex.

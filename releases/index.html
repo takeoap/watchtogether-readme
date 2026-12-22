@@ -25,12 +25,74 @@
       <h1>Release notes</h1>
       <p class="lead">Changes in the visionOS development builds. To find your version, open Help &amp; feedback → About &amp; privacy.</p>
       <section>
-        <p class="label">Version 0.10.0 · Build 24 · In development</p>
+        <p class="label">Version 0.10.2 · Build 29 · In development</p>
+        <h2>Settle in at your own eye height</h2>
+        <ul>
+          <li>Rooms match your seated eye height when you enter or recenter. Open Screen and room → Seating to sit a little higher or lower.</li>
+          <li>Universal can switch audio tracks and follows your saved audio language. It reads ahead to ride out short network delays and skips damaged packets.</li>
+          <li>Compressed Blu-ray subtitle tracks in MKV files now appear and no longer switch off mid-film.</li>
+          <li>Malformed replies from an SMB drive no longer crash the app. Back cancels a movie that is slow to open.</li>
+          <li>Plex connects faster away from home. Choose Stream quality on the title page before you play. An interrupted resume can recover near your saved position.</li>
+          <li>Plex text can load supported embedded subtitles without converting the video. Native full screen has tabs for Subtitles and Movie volume.</li>
+          <li>Premiere and Vistas rooms have more modeled depth. Mist drifts in two layers, and Silly Mode has livelier props.</li>
+        </ul>
+      </section>
+      <section>
+        <p class="label">Version 0.10.2 · Build 28</p>
+        <h2>AAC sound from Apple’s decoder</h2>
+        <ul>
+          <li>Apple AudioToolbox handles AAC audio for Files and SMB. Universal keeps the original video resolution. Plex streaming settings are unchanged.</li>
+        </ul>
+      </section>
+      <section>
+        <p class="label">Version 0.10.2 · Build 27</p>
+        <h2>One engine for more of your movies</h2>
+        <ul>
+          <li>Universal replaces Direct Metal when you watch alone from Files or SMB. It plays MKV, VR, 3D and regular movies from the original file without converting the video.</li>
+          <li>Automatic starts MKV, packed 3D, VR and wide 8K files with Universal. Other compatible MP4, MOV and M4V files start with Apple Native.</li>
+          <li>Cancel or switch engines while a movie is opening. An open menu holds off automatic VR entry.</li>
+          <li>The playback report shows startup timings for each engine attempt.</li>
+        </ul>
+      </section>
+      <section>
+        <p class="label">Version 0.10.2 · Build 26</p>
+        <h2>Check playback and choose Plex tracks</h2>
+        <ul>
+          <li>Find Plex text first in Subtitles. Separate SRT, ASS and SSA files work without converting the movie. Captions stay at the bottom by default when menus open. Audio selection and turning subtitles off work more reliably after a reload.</li>
+          <li>Check audio, subtitles and picture size in the playback report. With SharePlay, compare playback states, estimated sync gap and message round trip.</li>
+          <li>Choose VR 180° side by side for an untagged 8K pair. Automatic tries Direct Metal first for these HEVC movies. Room controls keep their position between taps.</li>
+          <li>Room playback can refresh a missing picture automatically. Dismiss a library error to let the controls hide again.</li>
+          <li>Continue Watching can refresh sooner after repeated progress updates. SMB history checks the connected drive before offering to reopen a file.</li>
+        </ul>
+      </section>
+      <section>
+        <p class="label">Version 0.10.1 · Build 25</p>
+        <h2>Choose Plex quality for home and away</h2>
+        <ul>
+          <li>Set local and remote streaming quality separately in the Plex library settings. Automatic prefers Direct Play. Choose Original only to prevent conversion.</li>
+          <li>Reopen folders from saved SMB positions even when Keep titles after quitting is off.</li>
+          <li>Movie Night starts with a six-second countdown and SharePlay can wait for a stalled viewer by default. Previous settings are preserved.</li>
+          <li>Room controls open in a standard visionOS window. For a missing picture during solo Plex playback, use Reload Plex video in the chart panel.</li>
+          <li>Gaze highlights follow the shape of Plex library cards. Room and VR controls stay visible for ten seconds after interaction.</li>
+        </ul>
+      </section>
+      <section>
+        <p class="label">Version 0.10.0 · Build 24</p>
+        <h2>Pick your own seat</h2>
+        <ul>
+          <li>SharePlay starts with Personal seating unless you’ve saved another choice. Playback stays synchronized. Both viewers can enable Sync environments to match rooms and lighting.</li>
+          <li>Front row, Middle and Balcony move your viewpoint in all five cinemas while keeping screen settings separate. Open Seating to recenter or choose a new direction.</li>
+          <li>Explore 36 rooms, including 13 in Funny. Watch from an airplane seat in Economy Class, a giant desk in Honey, I’m Tiny or a tiny Japanese apartment in Shoebox TV.</li>
+          <li>Turn on Silly Mode under Screen and room → Atmosphere for a small surprise in each Funny room. Try Alien Abduction and keep an eye on the tractor beam.</li>
+          <li>The player refreshes the picture after switching rooms. Playback keeps its place.</li>
+          <li>Fright Night is the new app icon. Switch back to the original artwork inside the app under About &amp; privacy.</li>
+        </ul>
         <h2>Watch more personal videos on your own</h2>
         <ul>
-          <li>Resume movies and episodes from Play history, see previews from playback and open the enclosing folder for personal files. Saving the list, links and images between launches is optional.</li>
-          <li>Open a movie from Files or an SMB drive. Automatic tries Apple Native first for MP4, MOV, M4V and compatible indexed MKV. For a difficult file, try Enhanced or Software from the movie preview or the chart button during playback. The next movie starts with Automatic.</li>
-          <li>Browse AVI, WebM, TS, MTS, M2TS, MPG, MPEG, FLV, WMV and ASF files for solo viewing. These start with Enhanced.</li>
+          <li>Resume movies and episodes from Play history, see previews from playback and open the enclosing folder for personal files.</li>
+          <li>Open a movie from Files or an SMB drive. Automatic tries Apple Native first for MP4, MOV, M4V and compatible indexed MKV. For side-by-side or over-under VR, try Direct Metal in the movie preview or the chart panel to keep source resolution up to 8K on supported hardware. The next movie starts with Automatic.</li>
+          <li>Play indexed MKV files with compatible AV1 video. When watching alone, convert only the soundtrack for supported MKVs with incompatible audio. Select embedded SRT, plain-text ASS/SSA or uncropped PGS captions.</li>
+          <li>Browse more solo formats including OGV, VOB, 3GP, MXF, DV and MJ2.</li>
           <li>Enhanced and Software convert on your headset to SDR H.264 with stereo AAC. The original stays unchanged. High-resolution VR can still struggle. SharePlay with personal files requires Apple Native, and Plex keeps its own streaming settings.</li>
           <li>Choose matching ASS or SSA dialogue and uncropped Blu-ray PGS image subtitles alongside SRT files. Check timing and adjust placement on your headset.</li>
         </ul>
